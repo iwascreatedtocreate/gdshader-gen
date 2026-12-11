@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cy4m2atl7gfc6"]
+
+[ext_resource type="Shader" uid="uid://brplpoqgeabib" path="res://shaders/2d/recipes/frozen.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/adjust_brightness = 0.12
+shader_parameter/adjust_contrast = 1.15
+shader_parameter/adjust_saturation = 1.0
+shader_parameter/adjust_exposure = 0.0
+shader_parameter/adjust_gamma = 1.0
+shader_parameter/tint_color = Color(0.55, 0.85, 1, 1)
+shader_parameter/tint_amount = 0.85
+shader_parameter/outline_color = Color(0.8, 0.95, 1, 1)
+shader_parameter/outline_width = 1.0
+shader_parameter/outline_pulse = 0.0
+shader_parameter/shine_color = Color(1, 1, 1, 0.85)
+shader_parameter/shine_width = 0.1
+shader_parameter/shine_softness = 0.5
+shader_parameter/shine_angle = 25.0
+shader_parameter/shine_speed = 1.2
+shader_parameter/shine_pause = 0.8

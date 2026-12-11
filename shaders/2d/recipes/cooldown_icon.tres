@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bb231rkupraw6"]
+
+[ext_resource type="Shader" uid="uid://du5veajp472bt" path="res://shaders/2d/recipes/cooldown_icon.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/progress_value = 0.65
+shader_parameter/progress_dim = Color(0, 0, 0, 0.65)
+shader_parameter/progress_softness = 0.002

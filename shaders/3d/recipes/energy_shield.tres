@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cmeh25dwrxfib"]
+
+[ext_resource type="Shader" uid="uid://c2fmact0gul2n" path="res://shaders/3d/recipes/energy_shield.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.82, 0.84, 0.88, 1)
+shader_parameter/surface_roughness = 0.55
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/shield_color = Color(0.2, 0.7, 1, 1)
+shader_parameter/shield_alpha = 0.35
+shader_parameter/shield_scale = 10.0
+shader_parameter/shield_width = 0.06
+shader_parameter/shield_pulse = 1.5
+shader_parameter/shield_fresnel = 2.5
+shader_parameter/shield_intensity = 1.6

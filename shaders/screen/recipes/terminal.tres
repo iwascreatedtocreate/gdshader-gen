@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cd6cd10vtu30e"]
+
+[ext_resource type="Shader" uid="uid://b3g5512u364ni" path="res://shaders/screen/recipes/terminal.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/glow_threshold = 0.4
+shader_parameter/glow_radius = 5.0
+shader_parameter/glow_intensity = 0.7
+shader_parameter/glow_tint = Color(1, 1, 1, 1)
+shader_parameter/ascii_cell = 10.0
+shader_parameter/ascii_ink = Color(0.35, 1, 0.55, 1)
+shader_parameter/ascii_bg = Color(0.02, 0.04, 0.03, 1)
+shader_parameter/ascii_gain = 1.2
+shader_parameter/scanlines_spacing = 2.0
+shader_parameter/scanlines_intensity = 0.3
+shader_parameter/scanlines_thickness = 0.5
+shader_parameter/scanlines_speed = 0.0

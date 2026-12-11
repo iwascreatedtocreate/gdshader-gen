@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://g2buio0380jq"]
+
+[ext_resource type="Shader" uid="uid://ci7v0kgveirwv" path="res://shaders/screen/recipes/flashback.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/sepia_amount = 0.9
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
+shader_parameter/vignette_intensity = 0.7
+shader_parameter/vignette_radius = 0.95
+shader_parameter/vignette_softness = 0.6
+shader_parameter/vignette_pulse = 0.0
+shader_parameter/grain_amount = 0.08
+shader_parameter/grain_size = 1.0
+shader_parameter/grain_fps = 24.0
+shader_parameter/grain_colored = false
+shader_parameter/oldfilm_flicker = 0.15
+shader_parameter/oldfilm_scratches = 0.4
+shader_parameter/oldfilm_dust = 0.4

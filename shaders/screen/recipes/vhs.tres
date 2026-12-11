@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://152ltuvwl4gw"]
+
+[ext_resource type="Shader" uid="uid://dr80jx6jbm2bi" path="res://shaders/screen/recipes/vhs.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/vhs_jitter = 1.5
+shader_parameter/vhs_bleed = 2.5
+shader_parameter/vhs_tracking = 0.5
+shader_parameter/vhs_band_speed = 0.2
+shader_parameter/vhs_noise = 0.08
+shader_parameter/adjust_brightness = 0.0
+shader_parameter/adjust_contrast = 1.1
+shader_parameter/adjust_saturation = 0.85
+shader_parameter/adjust_exposure = 0.0
+shader_parameter/adjust_gamma = 1.0
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
+shader_parameter/vignette_intensity = 0.35
+shader_parameter/vignette_radius = 0.95
+shader_parameter/vignette_softness = 0.6
+shader_parameter/vignette_pulse = 0.0
+shader_parameter/grain_amount = 0.06
+shader_parameter/grain_size = 1.0
+shader_parameter/grain_fps = 24.0
+shader_parameter/grain_colored = false

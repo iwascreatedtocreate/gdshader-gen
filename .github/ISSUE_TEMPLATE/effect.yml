@@ -1,0 +1,26 @@
+name: Effect request
+description: An effect or recipe you'd like to see on the site
+labels: [effect request]
+body:
+  - type: dropdown
+    id: target
+    attributes:
+      label: For
+      options:
+        - 2D sprite / UI
+        - Screen effect
+        - 3D material
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do
+      description: A short description is enough. A reference (game, video, gif) helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: knobs
+    attributes:
+      label: Settings you'd want to tweak
+      placeholder: speed, color, how far it spreads...

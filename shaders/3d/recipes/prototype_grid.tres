@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b2djb8k8ikbxa"]
+
+[ext_resource type="Shader" uid="uid://djqvdqkacdwh4" path="res://shaders/3d/recipes/prototype_grid.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.82, 0.84, 0.88, 1)
+shader_parameter/surface_roughness = 0.55
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/grid_base = Color(0.36, 0.39, 0.44, 1)
+shader_parameter/grid_line = Color(0.86, 0.9, 0.95, 1)
+shader_parameter/grid_cell = 1.0
+shader_parameter/grid_width = 0.04
+shader_parameter/grid_sub = 4.0
+shader_parameter/grid_checker = true

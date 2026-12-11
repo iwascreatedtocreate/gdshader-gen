@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dmfa6dlrsuxa"]
+
+[ext_resource type="Shader" uid="uid://s7sqqampefly" path="res://shaders/2d/recipes/palette_swap.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/swap_from1 = Color(0.36, 0.8, 0.35, 1)
+shader_parameter/swap_to1 = Color(0.95, 0.45, 0.25, 1)
+shader_parameter/swap_from2 = Color(0.2, 0.55, 0.25, 1)
+shader_parameter/swap_to2 = Color(0.65, 0.2, 0.15, 1)
+shader_parameter/swap_tolerance = 0.08
+shader_parameter/swap_smoothness = 0.05

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b5ubpefch2mja"]
+
+[ext_resource type="Shader" uid="uid://doj26s8gc2i1d" path="res://shaders/screen/recipes/low_health.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/chroma_amount = 2.0
+shader_parameter/chroma_jitter = 0.0
+shader_parameter/grayscale_amount = 0.55
+shader_parameter/vignette_color = Color(0.6, 0, 0.02, 1)
+shader_parameter/vignette_intensity = 0.85
+shader_parameter/vignette_radius = 1.0
+shader_parameter/vignette_softness = 0.7
+shader_parameter/vignette_pulse = 5.0

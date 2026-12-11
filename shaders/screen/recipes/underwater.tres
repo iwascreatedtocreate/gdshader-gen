@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dm6kohb8515sq"]
+
+[ext_resource type="Shader" uid="uid://5031ql2lpw2q" path="res://shaders/screen/recipes/underwater.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/wave_amplitude = 3.0
+shader_parameter/wave_frequency = 2.0
+shader_parameter/wave_speed = 1.5
+shader_parameter/heat_strength = 2.0
+shader_parameter/heat_scale = 8.0
+shader_parameter/heat_speed = 0.6
+shader_parameter/heat_fade = 0.0
+shader_parameter/tint_color = Color(0.2, 0.55, 0.75, 1)
+shader_parameter/tint_amount = 0.55
+shader_parameter/vignette_color = Color(0, 0.08, 0.15, 1)
+shader_parameter/vignette_intensity = 0.7
+shader_parameter/vignette_radius = 0.95
+shader_parameter/vignette_softness = 0.6
+shader_parameter/vignette_pulse = 0.0

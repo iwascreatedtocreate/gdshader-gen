@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bjdvtyloxykvk"]
+
+[ext_resource type="Shader" uid="uid://c1jo3kss0gxqh" path="res://shaders/3d/recipes/hologram.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.82, 0.84, 0.88, 1)
+shader_parameter/surface_roughness = 0.55
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/holo3d_color = Color(0.25, 0.85, 1, 1)
+shader_parameter/holo3d_alpha = 0.45
+shader_parameter/holo3d_density = 60.0
+shader_parameter/holo3d_speed = 4.0
+shader_parameter/holo3d_fresnel = 2.0
+shader_parameter/holo3d_intensity = 1.2
+shader_parameter/holo3d_flicker = 0.15
+shader_parameter/holo3d_glitch = 0.4

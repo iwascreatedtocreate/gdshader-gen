@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://betxuxpgn1t1"]
+
+[ext_resource type="Shader" uid="uid://bh7dhao2wnmud" path="res://shaders/3d/recipes/lava.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.82, 0.84, 0.88, 1)
+shader_parameter/surface_roughness = 0.9
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/jelly_amount = 0.03
+shader_parameter/jelly_scale = 1.5
+shader_parameter/jelly_speed = 0.4
+shader_parameter/noisemat_a = Color(0.12, 0.02, 0, 1)
+shader_parameter/noisemat_b = Color(1, 0.42, 0.05, 1)
+shader_parameter/noisemat_scale = 2.5
+shader_parameter/noisemat_speed = 0.25
+shader_parameter/noisemat_warp = 0.8
+shader_parameter/noisemat_contrast = 1.8
+shader_parameter/noisemat_energy = 2.5

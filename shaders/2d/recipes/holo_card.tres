@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dnhxh3aepftjm"]
+
+[ext_resource type="Shader" uid="uid://blqb47tc4eo54" path="res://shaders/2d/recipes/holo_card.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/card3d_tilt_x = 12.0
+shader_parameter/card3d_tilt_y = 18.0
+shader_parameter/card3d_wobble = 1.0
+shader_parameter/card3d_spin = 0.0
+shader_parameter/card3d_perspective = 0.5
+shader_parameter/card3d_shade = 0.35
+shader_parameter/rainbow_amount = 0.4
+shader_parameter/rainbow_scale = 1.5
+shader_parameter/rainbow_angle = 35.0
+shader_parameter/rainbow_speed = 0.25
+shader_parameter/rainbow_saturation = 0.7
+shader_parameter/shine_color = Color(1, 1, 1, 0.85)
+shader_parameter/shine_width = 0.14
+shader_parameter/shine_softness = 0.5
+shader_parameter/shine_angle = 25.0
+shader_parameter/shine_speed = 1.2
+shader_parameter/shine_pause = 1.0

@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://216lu1xs15qc"]
+
+[ext_resource type="Shader" uid="uid://bjj88c0oget2c" path="res://shaders/3d/recipes/stylized_water.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.1, 0.45, 0.65, 1)
+shader_parameter/surface_roughness = 0.1
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.9
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/wave3d_amplitude = 0.06
+shader_parameter/wave3d_frequency = 1.2
+shader_parameter/wave3d_speed = 2.0
+shader_parameter/heightgrad_bottom = Color(0.05, 0.3, 0.5, 1)
+shader_parameter/heightgrad_top = Color(0.5, 0.9, 1, 1)
+shader_parameter/heightgrad_min_y = -0.08
+shader_parameter/heightgrad_max_y = 0.08
+shader_parameter/heightgrad_amount = 1.0
+shader_parameter/fresnel_color = Color(0.7, 0.95, 1, 1)
+shader_parameter/fresnel_power = 4.0
+shader_parameter/fresnel_intensity = 0.6
+shader_parameter/fresnel_pulse = 0.0

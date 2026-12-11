@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://chp45ap0lks0s"]
+
+[ext_resource type="Shader" uid="uid://yo673x462cxe" path="res://shaders/screen/recipes/crt_tv.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/crt_curvature = 0.3
+shader_parameter/crt_corner = 0.04
+shader_parameter/crt_border = Color(0, 0, 0, 1)
+shader_parameter/chroma_amount = 1.5
+shader_parameter/chroma_jitter = 0.0
+shader_parameter/glow_threshold = 0.6
+shader_parameter/glow_radius = 6.0
+shader_parameter/glow_intensity = 0.6
+shader_parameter/glow_tint = Color(1, 1, 1, 1)
+shader_parameter/scanlines_spacing = 3.0
+shader_parameter/scanlines_intensity = 0.4
+shader_parameter/scanlines_thickness = 0.5
+shader_parameter/scanlines_speed = 0.0
+shader_parameter/lcd_cell = 3.0
+shader_parameter/lcd_intensity = 0.25
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
+shader_parameter/vignette_intensity = 0.45
+shader_parameter/vignette_radius = 0.95
+shader_parameter/vignette_softness = 0.6
+shader_parameter/vignette_pulse = 0.0

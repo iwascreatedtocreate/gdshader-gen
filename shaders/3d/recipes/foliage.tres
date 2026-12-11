@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://h434n63exslb"]
+
+[ext_resource type="Shader" uid="uid://bbvggkxwrtp1r" path="res://shaders/3d/recipes/foliage.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.35, 0.65, 0.25, 1)
+shader_parameter/surface_roughness = 0.8
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/wind3d_strength = 0.1
+shader_parameter/wind3d_speed = 1.5
+shader_parameter/wind3d_height = 1.0
+shader_parameter/wind3d_direction = Vector2(1, 0.3)
+shader_parameter/wind3d_flutter = 0.01
+shader_parameter/heightgrad_bottom = Color(0.12, 0.3, 0.1, 1)
+shader_parameter/heightgrad_top = Color(0.6, 0.9, 0.35, 1)
+shader_parameter/heightgrad_min_y = -1.0
+shader_parameter/heightgrad_max_y = 1.0
+shader_parameter/heightgrad_amount = 1.0
+shader_parameter/softlight_wrap = 0.5
+shader_parameter/softlight_tint = Color(0.55, 0.5, 0.65, 1)

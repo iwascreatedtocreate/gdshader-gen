@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dlrdi73lgbep7"]
+
+[ext_resource type="Shader" uid="uid://dsnkjwlyfotfv" path="res://shaders/screen/recipes/cinematic.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/adjust_brightness = 0.0
+shader_parameter/adjust_contrast = 1.1
+shader_parameter/adjust_saturation = 0.9
+shader_parameter/adjust_exposure = 0.0
+shader_parameter/adjust_gamma = 1.0
+shader_parameter/splittone_shadows = Color(0.1, 0.35, 0.55, 1)
+shader_parameter/splittone_highlights = Color(1, 0.72, 0.4, 1)
+shader_parameter/splittone_balance = 0.0
+shader_parameter/splittone_amount = 0.55
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
+shader_parameter/vignette_intensity = 0.45
+shader_parameter/vignette_radius = 0.95
+shader_parameter/vignette_softness = 0.6
+shader_parameter/vignette_pulse = 0.0
+shader_parameter/grain_amount = 0.04
+shader_parameter/grain_size = 1.0
+shader_parameter/grain_fps = 24.0
+shader_parameter/grain_colored = false
+shader_parameter/letterbox_size = 0.11
+shader_parameter/letterbox_color = Color(0, 0, 0, 1)

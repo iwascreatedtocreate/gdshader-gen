@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dmu3wikympso4"]
+
+[ext_resource type="Shader" uid="uid://cw6jx7gj7py01" path="res://shaders/2d/recipes/shiny_pickup.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/bob_height = 3.0
+shader_parameter/bob_speed = 2.0
+shader_parameter/bob_tilt = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/outline_width = 1.5
+shader_parameter/outline_pulse = 0.0
+shader_parameter/shine_color = Color(1, 1, 1, 0.85)
+shader_parameter/shine_width = 0.1
+shader_parameter/shine_softness = 0.5
+shader_parameter/shine_angle = 25.0
+shader_parameter/shine_speed = 1.2
+shader_parameter/shine_pause = 1.5

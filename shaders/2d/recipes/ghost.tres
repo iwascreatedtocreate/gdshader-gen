@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bau01yrs0i0h0"]
+
+[ext_resource type="Shader" uid="uid://b3qu24erw464t" path="res://shaders/2d/recipes/ghost.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/bob_height = 5.0
+shader_parameter/bob_speed = 1.4
+shader_parameter/bob_tilt = 0.0
+shader_parameter/wave_amplitude = 1.5
+shader_parameter/wave_frequency = 2.0
+shader_parameter/wave_speed = 3.0
+shader_parameter/tint_color = Color(0.6, 0.9, 1, 1)
+shader_parameter/tint_amount = 0.7
+shader_parameter/blink_active = true
+shader_parameter/blink_speed = 3.0
+shader_parameter/blink_min_alpha = 0.35

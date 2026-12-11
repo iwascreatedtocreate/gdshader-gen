@@ -1,0 +1,30 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cekth1hbxxkyq"]
+
+[ext_resource type="Shader" uid="uid://pg7qbcs6i2xs" path="res://shaders/3d/recipes/toon.gdshader" id="1_main"]
+[ext_resource type="Shader" uid="uid://cj7k77e66ner8" path="res://shaders/3d/recipes/toon_outline.gdshader" id="2_outline"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_outline"]
+render_priority = -1
+shader = ExtResource("2_outline")
+shader_parameter/outline3d_color = Color(0.03, 0.03, 0.06, 1)
+shader_parameter/outline3d_width = 3.0
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_outline")
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.95, 0.55, 0.35, 1)
+shader_parameter/surface_roughness = 0.8
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/toon_offset = 0.0
+shader_parameter/toon_smoothness = 0.02
+shader_parameter/toon_shadow = Color(0.38, 0.42, 0.6, 1)
+shader_parameter/toon_gloss = 40.0
+shader_parameter/toon_spec_strength = 0.5
+shader_parameter/toon_rim_amount = 0.72
+shader_parameter/toon_rim_color = Color(1, 1, 1, 1)
+shader_parameter/toon_rim_strength = 0.4

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://mvkcuppw0ffa"]
+
+[ext_resource type="Shader" uid="uid://b3wc1d5lquxap" path="res://shaders/screen/recipes/miniature.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/tiltshift_focus = 0.55
+shader_parameter/tiltshift_band = 0.12
+shader_parameter/tiltshift_radius = 6.0
+shader_parameter/adjust_brightness = 0.0
+shader_parameter/adjust_contrast = 1.1
+shader_parameter/adjust_saturation = 1.4
+shader_parameter/adjust_exposure = 0.0
+shader_parameter/adjust_gamma = 1.0

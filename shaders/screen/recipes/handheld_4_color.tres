@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://7s0jddj3ainj"]
+
+[ext_resource type="Shader" uid="uid://bbfmarcicksy" path="res://shaders/screen/recipes/handheld_4_color.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/pixelate_size = 3.0
+shader_parameter/palette_dither = 0.35
+shader_parameter/palette_dither_scale = 3.0

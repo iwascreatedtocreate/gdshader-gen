@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://chl33vwtkkii"]
+
+[ext_resource type="Shader" uid="uid://t3cdq2oatelv" path="res://shaders/screen/recipes/speed_boost.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/zoomblur_center = Vector2(0.5, 0.5)
+shader_parameter/zoomblur_strength = 0.06
+shader_parameter/chroma_amount = 3.0
+shader_parameter/chroma_jitter = 0.0
+shader_parameter/speedlines_amount = 1.0
+shader_parameter/speedlines_color = Color(1, 1, 1, 0.85)
+shader_parameter/speedlines_density = 120.0
+shader_parameter/speedlines_thickness = 0.3
+shader_parameter/speedlines_inner = 0.35
+shader_parameter/speedlines_softness = 0.2
+shader_parameter/speedlines_speed = 14.0
+shader_parameter/speedlines_center = Vector2(0.5, 0.5)

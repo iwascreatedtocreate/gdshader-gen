@@ -1,0 +1,578 @@
+[
+	{
+		"target": "sprite",
+		"slug": "shiny_pickup",
+		"name": "Shiny pickup",
+		"tres": "shaders/2d/recipes/shiny_pickup.tres",
+		"preview": {
+			"sprite": "gem",
+			"spriteBg": "checker",
+			"spriteFilter": "linear",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "hit_flash",
+		"name": "Hit flash",
+		"tres": "shaders/2d/recipes/hit_flash.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [
+			{
+				"name": "flash_amount",
+				"min": 0,
+				"max": 1
+			}
+		],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "pixel_outline",
+		"name": "Pixel outline",
+		"tres": "shaders/2d/recipes/pixel_outline.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "selected",
+		"name": "Selected",
+		"tres": "shaders/2d/recipes/selected.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "burn_away",
+		"name": "Burn away",
+		"tres": "shaders/2d/recipes/burn_away.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [
+			{
+				"name": "dissolve_amount",
+				"min": 0,
+				"max": 1
+			}
+		],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "ghost",
+		"name": "Ghost",
+		"tres": "shaders/2d/recipes/ghost.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "frozen",
+		"name": "Frozen",
+		"tres": "shaders/2d/recipes/frozen.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "poisoned",
+		"name": "Poisoned",
+		"tres": "shaders/2d/recipes/poisoned.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "invincible",
+		"name": "Invincible",
+		"tres": "shaders/2d/recipes/invincible.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "palette_swap",
+		"name": "Palette swap",
+		"tres": "shaders/2d/recipes/palette_swap.tres",
+		"preview": {
+			"sprite": "slime",
+			"spriteBg": "checker",
+			"spriteFilter": "nearest",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "wind_grass",
+		"name": "Wind grass",
+		"tres": "shaders/2d/recipes/wind_grass.tres",
+		"preview": {
+			"sprite": "grass",
+			"spriteBg": "checker",
+			"spriteFilter": "linear",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "holo_card",
+		"name": "Holo card",
+		"tres": "shaders/2d/recipes/holo_card.tres",
+		"preview": {
+			"sprite": "card",
+			"spriteBg": "checker",
+			"spriteFilter": "linear",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "cooldown_icon",
+		"name": "Cooldown icon",
+		"tres": "shaders/2d/recipes/cooldown_icon.tres",
+		"preview": {
+			"sprite": "card",
+			"spriteBg": "checker",
+			"spriteFilter": "linear",
+			"spriteZoom": 0
+		},
+		"anim": [
+			{
+				"name": "progress_value",
+				"min": 0,
+				"max": 1
+			}
+		],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "round_avatar",
+		"name": "Round avatar",
+		"tres": "shaders/2d/recipes/round_avatar.tres",
+		"preview": {
+			"sprite": "card",
+			"spriteBg": "checker",
+			"spriteFilter": "linear",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "sprite",
+		"slug": "handheld_green",
+		"name": "Handheld green",
+		"tres": "shaders/2d/recipes/handheld_green.tres",
+		"preview": {
+			"sprite": "gem",
+			"spriteBg": "checker",
+			"spriteFilter": "linear",
+			"spriteZoom": 0
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "crt_tv",
+		"name": "CRT TV",
+		"tres": "shaders/screen/recipes/crt_tv.tres",
+		"preview": {
+			"scene": "city"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "vhs",
+		"name": "VHS",
+		"tres": "shaders/screen/recipes/vhs.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "handheld_4_color",
+		"name": "Handheld 4 color",
+		"tres": "shaders/screen/recipes/handheld_4_color.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "16_color_dither",
+		"name": "16 color dither",
+		"tres": "shaders/screen/recipes/16_color_dither.tres",
+		"preview": {
+			"scene": "city"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "night_vision",
+		"name": "Night vision",
+		"tres": "shaders/screen/recipes/night_vision.tres",
+		"preview": {
+			"scene": "city"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "underwater",
+		"name": "Underwater",
+		"tres": "shaders/screen/recipes/underwater.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "flashback",
+		"name": "Flashback",
+		"tres": "shaders/screen/recipes/flashback.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "low_health",
+		"name": "Low health",
+		"tres": "shaders/screen/recipes/low_health.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "comic_print",
+		"name": "Comic print",
+		"tres": "shaders/screen/recipes/comic_print.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "terminal",
+		"name": "Terminal",
+		"tres": "shaders/screen/recipes/terminal.tres",
+		"preview": {
+			"scene": "city"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "speed_boost",
+		"name": "Speed boost",
+		"tres": "shaders/screen/recipes/speed_boost.tres",
+		"preview": {
+			"scene": "city"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "glitch",
+		"name": "Glitch",
+		"tres": "shaders/screen/recipes/glitch.tres",
+		"preview": {
+			"scene": "city"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "cinematic",
+		"name": "Cinematic",
+		"tres": "shaders/screen/recipes/cinematic.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "miniature",
+		"name": "Miniature",
+		"tres": "shaders/screen/recipes/miniature.tres",
+		"preview": {
+			"scene": "city"
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "screen",
+		"slug": "iris_transition",
+		"name": "Iris transition",
+		"tres": "shaders/screen/recipes/iris_transition.tres",
+		"preview": {
+			"scene": "teton"
+		},
+		"anim": [
+			{
+				"name": "transition_progress",
+				"min": 0,
+				"max": 1
+			}
+		],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "toon",
+		"name": "Toon",
+		"tres": "shaders/3d/recipes/toon.tres",
+		"preview": {
+			"mesh": "torus",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "hologram",
+		"name": "Hologram",
+		"tres": "shaders/3d/recipes/hologram.tres",
+		"preview": {
+			"mesh": "torus",
+			"spatialBg": "dark",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "energy_shield",
+		"name": "Energy shield",
+		"tres": "shaders/3d/recipes/energy_shield.tres",
+		"preview": {
+			"mesh": "sphere",
+			"spatialBg": "dark",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "lava",
+		"name": "Lava",
+		"tres": "shaders/3d/recipes/lava.tres",
+		"preview": {
+			"mesh": "sphere",
+			"spatialBg": "dark",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "burn_away",
+		"name": "Burn away",
+		"tres": "shaders/3d/recipes/burn_away.tres",
+		"preview": {
+			"mesh": "torus",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [
+			{
+				"name": "dissolve3d_amount",
+				"min": 0,
+				"max": 1
+			}
+		],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "snowy_rock",
+		"name": "Snowy rock",
+		"tres": "shaders/3d/recipes/snowy_rock.tres",
+		"preview": {
+			"mesh": "sphere",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "prototype_grid",
+		"name": "Prototype grid",
+		"tres": "shaders/3d/recipes/prototype_grid.tres",
+		"preview": {
+			"mesh": "cube",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "ps1",
+		"name": "PS1",
+		"tres": "shaders/3d/recipes/ps1.tres",
+		"preview": {
+			"mesh": "cube",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": [
+			"surface_texture"
+		]
+	},
+	{
+		"target": "spatial",
+		"slug": "slime",
+		"name": "Slime",
+		"tres": "shaders/3d/recipes/slime.tres",
+		"preview": {
+			"mesh": "sphere",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "heartbeat",
+		"name": "Heartbeat",
+		"tres": "shaders/3d/recipes/heartbeat.tres",
+		"preview": {
+			"mesh": "sphere",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "stylized_water",
+		"name": "Stylized water",
+		"tres": "shaders/3d/recipes/stylized_water.tres",
+		"preview": {
+			"mesh": "plane",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "foliage",
+		"name": "Foliage",
+		"tres": "shaders/3d/recipes/foliage.tres",
+		"preview": {
+			"mesh": "cylinder",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	},
+	{
+		"target": "spatial",
+		"slug": "gold",
+		"name": "Gold",
+		"tres": "shaders/3d/recipes/gold.tres",
+		"preview": {
+			"mesh": "torus",
+			"spatialBg": "studio",
+			"autoRotate": true
+		},
+		"anim": [],
+		"texture": []
+	}
+]

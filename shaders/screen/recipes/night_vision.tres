@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bkykcs63bdbv6"]
+
+[ext_resource type="Shader" uid="uid://b75whvmqvslsa" path="res://shaders/screen/recipes/night_vision.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/adjust_brightness = 0.0
+shader_parameter/adjust_contrast = 1.2
+shader_parameter/adjust_saturation = 1.0
+shader_parameter/adjust_exposure = 0.8
+shader_parameter/adjust_gamma = 1.0
+shader_parameter/gradmap_c1 = Color(0, 0.04, 0, 1)
+shader_parameter/gradmap_c2 = Color(0.15, 0.75, 0.2, 1)
+shader_parameter/gradmap_c3 = Color(0.85, 1, 0.8, 1)
+shader_parameter/gradmap_amount = 1.0
+shader_parameter/gradmap_cycle = 0.0
+shader_parameter/scanlines_spacing = 2.0
+shader_parameter/scanlines_intensity = 0.25
+shader_parameter/scanlines_thickness = 0.5
+shader_parameter/scanlines_speed = 0.0
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
+shader_parameter/vignette_intensity = 0.9
+shader_parameter/vignette_radius = 0.85
+shader_parameter/vignette_softness = 0.6
+shader_parameter/vignette_pulse = 0.0
+shader_parameter/grain_amount = 0.16
+shader_parameter/grain_size = 1.0
+shader_parameter/grain_fps = 24.0
+shader_parameter/grain_colored = false

@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://6y5d6oeip4fj"]
+
+[ext_resource type="Shader" uid="uid://csd75v34s310c" path="res://shaders/screen/recipes/glitch.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/glitch_intensity = 1.0
+shader_parameter/glitch_strength = 12.0
+shader_parameter/glitch_slices = 28.0
+shader_parameter/glitch_speed = 8.0
+shader_parameter/glitch_chance = 0.25
+shader_parameter/chroma_amount = 4.0
+shader_parameter/chroma_jitter = 0.8
+shader_parameter/scanlines_spacing = 2.0
+shader_parameter/scanlines_intensity = 0.2
+shader_parameter/scanlines_thickness = 0.5
+shader_parameter/scanlines_speed = 20.0

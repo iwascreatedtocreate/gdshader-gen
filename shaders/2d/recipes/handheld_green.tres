@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bxy2itylqk2xe"]
+
+[ext_resource type="Shader" uid="uid://cwijt0rwuodpj" path="res://shaders/2d/recipes/handheld_green.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/palette_dither = 0.3
+shader_parameter/palette_dither_scale = 1.0

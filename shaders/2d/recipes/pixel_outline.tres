@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d23oun2o6lem8"]
+
+[ext_resource type="Shader" uid="uid://bjj521dh04ey5" path="res://shaders/2d/recipes/pixel_outline.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/outline_color = Color(0.05, 0.04, 0.09, 1)
+shader_parameter/outline_width = 1.0
+shader_parameter/outline_pulse = 0.0

@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dm07eox0vqx0q"]
+
+[ext_resource type="Shader" uid="uid://eb16v4bh7hsr" path="res://shaders/2d/recipes/round_avatar.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/shadow_offset = Vector2(0, 4)
+shader_parameter/shadow_color = Color(0, 0, 0, 0.45)
+shader_parameter/shadow_softness = 3.0
+shader_parameter/shape_border = 4.0
+shader_parameter/shape_border_color = Color(1, 1, 1, 1)
+shader_parameter/shape_softness = 1.0

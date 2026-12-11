@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c5t47iwggnuwm"]
+
+[ext_resource type="Shader" uid="uid://cwi1adiit67lw" path="res://shaders/screen/recipes/16_color_dither.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/pixelate_size = 2.0
+shader_parameter/palette_dither = 0.45
+shader_parameter/palette_dither_scale = 2.0

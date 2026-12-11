@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dh80koue6qwb7"]
+
+[ext_resource type="Shader" uid="uid://bvtd03t3gu5g6" path="res://shaders/screen/recipes/comic_print.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/edges_thickness = 1.2
+shader_parameter/edges_threshold = 0.35
+shader_parameter/edges_softness = 0.08
+shader_parameter/edges_line = Color(0.04, 0.05, 0.08, 1)
+shader_parameter/halftone_cell = 6.0
+shader_parameter/halftone_angle = 45.0
+shader_parameter/halftone_paper = Color(0.98, 0.95, 0.86, 1)
+shader_parameter/posterize_levels = 5.0

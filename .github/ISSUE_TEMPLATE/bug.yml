@@ -1,0 +1,41 @@
+name: Shader doesn't work
+description: A shader fails to compile, looks wrong, or behaves differently than the preview on the site
+labels: [bug]
+body:
+  - type: input
+    id: shader
+    attributes:
+      label: Which shader
+      description: File in this repo, or a share link from the site (Share link button, top right)
+      placeholder: shaders/2d/effects/outline.gdshader
+    validations:
+      required: true
+  - type: input
+    id: godot
+    attributes:
+      label: Godot version
+      placeholder: 4.4.1 stable
+    validations:
+      required: true
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Renderer
+      options:
+        - Forward+
+        - Mobile
+        - Compatibility
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Used on
+      placeholder: Sprite2D / AnimatedSprite2D with sprite frames / ColorRect / MeshInstance3D ...
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: The error from the Output panel if there is one, or a screenshot of what looks wrong
+    validations:
+      required: true

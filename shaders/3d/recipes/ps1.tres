@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cdf0wqdgtjej4"]
+
+[ext_resource type="Shader" uid="uid://clchg7uijx5e8" path="res://shaders/3d/recipes/ps1.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.82, 0.84, 0.88, 1)
+shader_parameter/surface_uv_scale = Vector2(1, 1)
+shader_parameter/surface_roughness = 0.55
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/snap_resolution = 90.0
+shader_parameter/uvpixel_resolution = 32.0
+shader_parameter/posterize_levels = 12.0
+shader_parameter/dither_levels = 24.0
+shader_parameter/dither_scale = 1.0
+shader_parameter/dither_strength = 0.6

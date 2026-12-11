@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b4qhcxowq0b8w"]
+
+[ext_resource type="Shader" uid="uid://bdqp1gym8ruy6" path="res://shaders/2d/recipes/burn_away.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/dissolve_amount = 0.4
+shader_parameter/dissolve_scale = 10.0
+shader_parameter/dissolve_edge = 0.06
+shader_parameter/dissolve_edge_color = Color(1, 0.5, 0.1, 1)
+shader_parameter/dissolve_edge_boost = 1.5

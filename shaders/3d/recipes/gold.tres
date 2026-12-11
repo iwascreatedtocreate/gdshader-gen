@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cjm1oq61fpii7"]
+
+[ext_resource type="Shader" uid="uid://dtickf2y7gplf" path="res://shaders/3d/recipes/gold.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(1, 0.78, 0.34, 1)
+shader_parameter/surface_roughness = 0.25
+shader_parameter/surface_metallic = 1.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false

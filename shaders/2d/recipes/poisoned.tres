@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://gln4i8r3s86s"]
+
+[ext_resource type="Shader" uid="uid://ug7ilcvuxppi" path="res://shaders/2d/recipes/poisoned.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/squash_amount = 0.04
+shader_parameter/squash_speed = 6.0
+shader_parameter/tint_color = Color(0.45, 1, 0.3, 1)
+shader_parameter/tint_amount = 0.6
+shader_parameter/aura_color = Color(0.4, 1, 0.3, 1)
+shader_parameter/aura_radius = 5.0
+shader_parameter/aura_intensity = 1.3
+shader_parameter/aura_pulse = 6.0

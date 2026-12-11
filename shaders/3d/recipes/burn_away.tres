@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d3b2veig2qfuw"]
+
+[ext_resource type="Shader" uid="uid://fwp8ru0okad" path="res://shaders/3d/recipes/burn_away.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.75, 0.72, 0.68, 1)
+shader_parameter/surface_roughness = 0.55
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/dissolve3d_amount = 0.4
+shader_parameter/dissolve3d_scale = 3.0
+shader_parameter/dissolve3d_edge = 0.05
+shader_parameter/dissolve3d_edge_color = Color(1, 0.45, 0.1, 1)
+shader_parameter/dissolve3d_edge_energy = 4.0

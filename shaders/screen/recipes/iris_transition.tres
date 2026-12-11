@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cvvogxsv13347"]
+
+[ext_resource type="Shader" uid="uid://ftwkqqrpbd0q" path="res://shaders/screen/recipes/iris_transition.gdshader" id="1_main"]
+
+[resource]
+shader = ExtResource("1_main")
+shader_parameter/transition_progress = 0.5
+shader_parameter/transition_color = Color(0.02, 0.02, 0.04, 1)
+shader_parameter/transition_softness = 0.04
+shader_parameter/transition_center = Vector2(0.5, 0.5)
+shader_parameter/transition_invert = false

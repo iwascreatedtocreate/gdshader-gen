@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ct2801yosoqq1"]
+
+[ext_resource type="Shader" uid="uid://d0xaynqcp2yon" path="res://shaders/3d/recipes/heartbeat.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.75, 0.08, 0.12, 1)
+shader_parameter/surface_roughness = 0.35
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.5
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/pulse3d_amount = 0.09
+shader_parameter/pulse3d_speed = 4.0
+shader_parameter/fresnel_color = Color(1, 0.3, 0.3, 1)
+shader_parameter/fresnel_power = 2.5
+shader_parameter/fresnel_intensity = 1.2
+shader_parameter/fresnel_pulse = 0.0

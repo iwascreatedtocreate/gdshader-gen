@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c6ahfxtlgytyp"]
+
+[ext_resource type="Shader" uid="uid://divawv0pwxwcs" path="res://shaders/3d/recipes/slime.gdshader" id="1_main"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_main")
+shader_parameter/surface_albedo = Color(0.35, 0.85, 0.4, 1)
+shader_parameter/surface_roughness = 0.15
+shader_parameter/surface_metallic = 0.0
+shader_parameter/surface_specular = 0.8
+shader_parameter/surface_emission = Color(0, 0, 0, 1)
+shader_parameter/surface_emission_energy = 1.0
+shader_parameter/surface_vertex_color = false
+shader_parameter/jelly_amount = 0.07
+shader_parameter/jelly_scale = 2.0
+shader_parameter/jelly_speed = 1.1
+shader_parameter/fresnel_color = Color(0.7, 1, 0.6, 1)
+shader_parameter/fresnel_power = 2.5
+shader_parameter/fresnel_intensity = 0.8
+shader_parameter/fresnel_pulse = 0.0
